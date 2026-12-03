@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mahbub Alam — ICT educator, technology enthusiast, bug bounty learner and blockchain researcher.">
+  <title>Mahbub Alam | Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf3ff;--muted:#a7b4ca;--accent:#70e1c1;--accent2:#8ca7ff;--line:rgba(255,255,255,.1);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1a2b4b 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
+    .menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:10px}
+    .hero{padding:112px 0 90px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;min-height:610px}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-.045em;margin:18px 0}.hero h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:18px;max-width:650px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;font-size:14px;border:1px solid var(--line)}.primary{background:var(--accent);color:#07131b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(112,225,193,.12),rgba(140,167,255,.08));padding:28px;border-radius:24px;box-shadow:0 25px 80px rgba(0,0,0,.22)}
+    .avatar{width:82px;height:82px;border-radius:24px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07131b;font-size:30px;font-weight:900;margin-bottom:24px}
+    .hero-card h3{margin:0 0 5px;font-size:21px}.hero-card p{color:var(--muted);margin:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{font-size:12px;padding:6px 10px;border-radius:30px;background:rgba(255,255,255,.07);color:#dce8fa;border:1px solid var(--line)}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-head{max-width:650px;margin-bottom:34px}.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:9px 0 12px;letter-spacing:-.03em}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.panel p{color:var(--muted);margin:8px 0 0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel2);padding:17px;border-radius:14px}.fact strong{display:block;font-size:22px;color:var(--accent)}.fact span{color:var(--muted);font-size:13px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}.service:hover{transform:translateY(-4px);border-color:rgba(112,225,193,.5)}.ico{font-size:24px}.service h3{margin:13px 0 6px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .skill-list{display:flex;flex-wrap:wrap;gap:11px}.skill{border:1px solid var(--line);background:var(--panel);padding:10px 15px;border-radius:11px;color:#dbe6f8;font-size:14px}
+    .project{display:flex;flex-direction:column;min-height:220px}.project .tag{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}.project h3{font-size:20px;margin:12px 0 6px}.project p{flex:1}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}.contact-links{display:grid;gap:12px}.contact-link{padding:15px 17px;background:var(--panel);border:1px solid var(--line);border-radius:13px;color:var(--muted)}.contact-link strong{display:block;color:var(--text);font-size:13px}
+    footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:78px 0 65px;gap:35px}.cards{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0d1528;padding:20px;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.about-grid,.contact{grid-template-columns:1fr}}
+    @media(max-width:540px){.cards{grid-template-columns:1fr}.wrap{width:min(var(--max),calc(100% - 30px))}.hero h1{font-size:44px}section{padding:60px 0}.facts{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">MA<span>.</span></a>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#services">What I Do</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  <button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Technology · Education · Research</div>
+      <h1>Hi, I'm <span>Mahbub Alam.</span><br>Building with technology.</h1>
+      <p class="lead">ICT educator and technology enthusiast focused on practical digital skills, IT support, cybersecurity learning, bug bounty research and blockchain technology.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#projects">Explore my work</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">MA</div>
+      <h3>ICT Instructor & Technology Researcher</h3>
+      <p>Helping people learn, use and understand technology through practical work.</p>
+      <div class="chips"><span class="chip">ICT Education</span><span class="chip">IT Support</span><span class="chip">Bug Bounty</span><span class="chip">Blockchain</span></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">A little about me</div><h2>Technology should solve real problems.</h2><p>I enjoy working at the intersection of education, technology and research.</p></div>
+    <div class="about-grid">
+      <div class="panel"><h3>My approach</h3><p>My work combines teaching ICT, managing computer-lab environments, supporting day-to-day technology operations and exploring emerging areas of technology. I value clear communication, continuous learning and solutions that are useful in the real world.</p></div>
+      <div class="facts"><div class="fact"><strong>ICT</strong><span>Teaching & learning</span></div><div class="fact"><strong>IT</strong><span>Systems & support</span></div><div class="fact"><strong>Security</strong><span>Bug bounty learning</span></div><div class="fact"><strong>Web3</strong><span>Blockchain research</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="services"><div class="wrap">
+    <div class="section-head"><div class="kicker">What I do</div><h2>Areas of work</h2><p>A mix of hands-on technical work, education and independent research.</p></div>
+    <div class="cards">
+      <article class="service"><div class="ico">💻</div><h3>ICT Education</h3><p>Teaching computer fundamentals, office applications, internet safety and practical digital skills.</p></article>
+      <article class="service"><div class="ico">🛠️</div><h3>IT & Lab Management</h3><p>Computer setup, troubleshooting, printer and network support, lab maintenance and user assistance.</p></article>
+      <article class="service"><div class="ico">🔐</div><h3>Cybersecurity Research</h3><p>Learning web security concepts, responsible vulnerability research and bug bounty methodology.</p></article>
+      <article class="service"><div class="ico">⛓️</div><h3>Blockchain Research</h3><p>Exploring blockchain ecosystems, smart-contract concepts and decentralized applications.</p></article>
+      <article class="service"><div class="ico">🎨</div><h3>Digital Content</h3><p>Creating educational materials, presentations, reports and visual content for digital platforms.</p></article>
+      <article class="service"><div class="ico">📊</div><h3>Data & Documentation</h3><p>Working with spreadsheets, student records, reports and organized digital documentation.</p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="kicker">Tools & knowledge</div><h2>Skills I'm building and using</h2><p>This list can be refined to reflect your exact tools, experience and proficiency.</p></div>
+    <div class="skill-list"><span class="skill">Computer Hardware</span><span class="skill">Windows</span><span class="skill">Networking Basics</span><span class="skill">IT Troubleshooting</span><span class="skill">Microsoft Office</span><span class="skill">Excel & Data Entry</span><span class="skill">ICT Teaching</span><span class="skill">Canva</span><span class="skill">Video Editing</span><span class="skill">Web Security</span><span class="skill">Bug Bounty Research</span><span class="skill">Blockchain</span><span class="skill">Technical Documentation</span></div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="kicker">Selected work</div><h2>Projects & experience</h2><p>A few areas where I apply my technical and creative skills.</p></div>
+    <div class="cards">
+      <article class="service project"><div class="tag">Education</div><h3>ICT Learning Programs</h3><p>Planning and delivering computer lessons with theory, hands-on practice, worksheets and assessments.</p></article>
+      <article class="service project"><div class="tag">IT Operations</div><h3>Computer Lab Management</h3><p>Supporting computer systems, shared printing, networking, software setup and everyday lab operations.</p></article>
+      <article class="service project"><div class="tag">Digital Product</div><h3>MessageWindow</h3><p>Contributing to digital product communication and launch-related content through Ravina Labs.</p></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div class="kicker">Contact</div><h2>Let's connect.</h2><p>Have a question, collaboration idea or technology project? Send me a message.</p></div>
+    <div class="contact">
+      <div class="panel"><h3>Open to meaningful conversations</h3><p>I'm interested in education, technology, cybersecurity learning and blockchain research. Add your preferred contact details below so visitors can reach you directly.</p></div>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:your.email@example.com"><strong>Email</strong>your.email@example.com</a>
+        <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><strong>LinkedIn</strong>Add your LinkedIn profile URL</a>
+        <a class="contact-link" href="https://github.com/" target="_blank" rel="noreferrer"><strong>GitHub</strong>Add your GitHub profile URL</a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Mahbub Alam. All rights reserved.</span><span>Designed with purpose · Built for the web</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu');
+  const links = document.getElementById('navlinks');
+  menu.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+</script>
+</body>
+</html>
